@@ -5,16 +5,16 @@
   "type": "module",
   "dependencies": {
     "@dnd/regole": "*",
-    "@fastify/cookie": "^11.1.2",
-    "@fastify/helmet": "^13.1.1",
-    "@fastify/rate-limit": "^11.2.0",
-    "fastify": "^5.12.5",
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/rate-limit": "^11.3.0",
+    "fastify": "^5.12.10",
     "pg": "^8.23.1"
   },
   "devDependencies": {
     "@types/pg": "^8.23.1",
     "esbuild": "^0.28.2",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "scripts": {
     "dev": "tsx watch --clear-screen=false src/principale.ts",
